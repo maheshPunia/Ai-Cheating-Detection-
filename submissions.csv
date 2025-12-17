@@ -1,0 +1,5 @@
+student_id,student_name,assignment_id,section,question,answer_text
+S1,Aakash,01,A,Define Artificial Intelligence.,Artificial intelligence is the simulation of human intelligence by machines that are programmed to think like humans.
+S2,Neha,01,A,Define Artificial Intelligence.,AI is basically copying human intelligence into machines so that they can think and act like people.
+S3,Rahul,01,B,Define Artificial Intelligence.,Artificial intelligence allows computers to perform tasks that usually require human intelligence such as problem solving and learning.
+S4,Priya,01,B,Define Artificial Intelligence.,"AI is making machines smart so they can solve problems, learn, and behave similar to humans."
